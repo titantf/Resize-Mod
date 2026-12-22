@@ -31,7 +31,7 @@ public void OnPluginStart()
 	RegAdminCmd("sm_scale", Command_Resize, ADMFLAG_GENERIC);
 }
 
-public int OnCvarChanged(ConVar cvar, const char[] oldValue, const char[] newValue)
+public void OnCvarChanged(ConVar cvar, const char[] oldValue, const char[] newValue)
 {
 	if (cvar == cvMinSize) g_flMinSize = cvMinSize.FloatValue;
 	if (cvar == cvMaxSize) g_flMaxSize = cvMaxSize.FloatValue;
